@@ -1,36 +1,160 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+
+# LearnHub Platform
+
+A modern Learning Management System (LMS) designed to provide a structured and interactive digital learning experience.
+
+## Overview
+
+LearnHub is a full-stack learning platform currently under development. It provides a centralized environment for learners to explore courses, manage their learning activities, access educational content, and interact with the learning community.
+
+The frontend is built with Next.js and TypeScript. Backend integration with Spring Boot and PostgreSQL is planned.
+
+## Features
+
+- Modern and responsive landing page
+- User authentication interface
+- Course library with search and filtering
+- Course details pages
+- Personalized learning dashboard
+- My Learning section
+- Community discussions interface
+- User profile and settings
+- Help center and FAQ
+- Articles and educational content
+- Interactive dashboard components
+
+## Technology Stack
+
+### Frontend
+- Next.js
+- React.js
+- TypeScript
+- Tailwind CSS
+- Lucide React
+- Recharts
+- React Hook Form
+- Zod
+
+### Backend (Planned Integration)
+- Java
+- Spring Boot
+- Spring Security
+- REST APIs
+
+### Database (Planned Integration)
+- PostgreSQL
+
+### Development Tools
+- Visual Studio Code
+- Git
+- GitHub
+- npm
+
+## Project Structure
+
+```text
+frontend/
+├── src/
+│   ├── app/
+│   │   ├── articles/
+│   │   ├── community/
+│   │   ├── course-library/
+│   │   ├── courses/
+│   │   ├── dashboard/
+│   │   ├── help/
+│   │   ├── login/
+│   │   ├── my-learning/
+│   │   ├── profile/
+│   │   ├── register/
+│   │   └── settings/
+│   ├── components/
+│   │   ├── blogs/
+│   │   ├── courses/
+│   │   ├── dashboard/
+│   │   └── layout/
+│   ├── lib/
+│   ├── services/
+│   ├── types/
+│   └── proxy.ts
+├── package.json
+└── README.md
+```
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js (LTS version recommended)
+- npm
+- Git
+
+### Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/naveenrajput8823/learnhub-platform.git
+```
+
+2. Navigate to the frontend directory:
+
+```bash
+cd learnhub-platform/frontend
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+5. Open your browser:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Current Development Status
 
-## Learn More
+- [x] Frontend project setup
+- [x] Landing page
+- [x] Dashboard UI
+- [x] Course library UI
+- [x] Course details pages
+- [x] Authentication pages UI
+- [x] Profile and settings UI
+- [x] Community UI
+- [ ] Spring Boot backend integration
+- [ ] PostgreSQL database integration
+- [ ] Production authentication and authorization
+- [ ] Complete end-to-end testing
+- [ ] Deployment
 
-To learn more about Next.js, take a look at the following resources:
+## Future Enhancements
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Role-based access control
+- Course enrollment and progress tracking
+- Secure authentication with JWT
+- Admin dashboard
+- Online assessments and quizzes
+- AI-powered learning assistant
+- Course management APIs
+- Cloud deployment
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Author
 
-## Deploy on Vercel
+**Naveen Rajput**
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- GitHub: https://github.com/naveenrajput8823
+- LinkedIn: https://www.linkedin.com/in/naveen-tanwar-422325251/
+- Portfolio: https://naveentanwar.vercel.app/
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+*LearnHub Platform — Building a better digital learning experience.*
